@@ -10,6 +10,8 @@
     <LangVersion>latest</LangVersion>
     <ImplicitUsings>enable</ImplicitUsings>
     <Nullable>enable</Nullable>
+    <NuGetAudit>true</NuGetAudit>
+    <NuGetAuditMode>all</NuGetAuditMode>
   </PropertyGroup>
 
   <PropertyGroup Condition="'$(MSBuildProjectName)' == 'OpenDota.NET' Or '$(MSBuildProjectName)' == 'OpenDota.NET.Microsoft.DependencyInjection'">
@@ -18,6 +20,11 @@
     <PackageProjectUrl>$(ProjectRepositoryUrl)</PackageProjectUrl>
     <RepositoryUrl>$(ProjectRepositoryUrl)</RepositoryUrl>
     <RepositoryType>git</RepositoryType>
+    <DebugType>portable</DebugType>
+    <PublishRepositoryUrl>true</PublishRepositoryUrl>
+    <IncludeSymbols>true</IncludeSymbols>
+    <SymbolPackageFormat>snupkg</SymbolPackageFormat>
+    <EnablePackageValidation>true</EnablePackageValidation>
     <PackageLicenseExpression>MIT</PackageLicenseExpression>
     <PackageTags>dota, dota2, api, opendota, opendota.com, client</PackageTags>
     <PackageIcon>icon.png</PackageIcon>
